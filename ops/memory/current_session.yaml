@@ -1,0 +1,34 @@
+session_id: "session-2026-02-26-a"
+mode: "paper-only"
+timestamp_start_utc: "2026-02-26T00:00:00Z"
+
+market_watchlist:
+  - market_id: ""
+    slug: ""
+    token_id: ""
+    notes: ""
+
+open_paper_positions: []
+
+risk_state:
+  max_notional_per_trade_usd: 5.0
+  max_concurrent_positions: 3
+  cooldown_minutes: 5
+  daily_drawdown_limit_usd: -10.0
+  daily_pnl_usd: 0.0
+  drawdown_lock: false
+  live_execution_allowed: false
+
+last_decisions:
+  - timestamp_utc: ""
+    market_id: ""
+    token_id: ""
+    strategy_outputs: []
+    consensus:
+      support: 0.0
+      net_score: 0.0
+      action: "NO_TRADE"
+    risk_gate_pass: false
+    risk_gate_reasons: []
+    rationale: ""
+    outcome: "pending"

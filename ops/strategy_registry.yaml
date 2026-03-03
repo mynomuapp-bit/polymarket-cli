@@ -1,0 +1,37 @@
+version: 1
+default_mode: paper-only
+consensus:
+  min_support: 0.70
+  min_abs_net_score: 0.35
+  confidence_floor: 0.70
+
+strategies:
+  - name: swarm-consensus
+    status: active
+    weight: 0.40
+    timeframe: 5m
+    required_inputs:
+      - order_book
+      - spread
+      - momentum
+      - event_context
+
+  - name: options-arb
+    status: active
+    weight: 0.35
+    timeframe: 15m
+    required_inputs:
+      - implied_probability
+      - correlated_markets
+      - depth_imbalance
+      - fee_assumptions
+
+  - name: scalper
+    status: active
+    weight: 0.25
+    timeframe: 1m
+    required_inputs:
+      - top_of_book
+      - spread
+      - microprice
+      - recent_trades
